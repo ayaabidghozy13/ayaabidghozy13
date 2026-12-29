@@ -1,4 +1,4 @@
-# Eya Abid Ghozzi
+<img src="./header.svg" alt="Eya Abid Ghozzi" width="100%">
 
 **Project Manager, Data Migration and Tooling (apprenticeship) at Numih France**  
 **Health IT Engineering Student at ISIS Castres (Groupe INSA Toulouse), Class of 2028**
